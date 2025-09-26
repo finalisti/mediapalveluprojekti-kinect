@@ -1,0 +1,33 @@
+{
+  "name": "mediapalveluprojekti-kinect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.ts",
+    "build": "tsc",
+    "lint": "eslint --fix src test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/finalisti/mediapalveluprojekti-kinect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/finalisti/mediapalveluprojekti-kinect/issues"
+  },
+  "homepage": "https://github.com/finalisti/mediapalveluprojekti-kinect#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/node": "^24.5.2",
+    "eslint": "^9.36.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.1"
+  }
+}
