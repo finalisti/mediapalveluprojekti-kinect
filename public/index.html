@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Camera Demo</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Camera Demo</h1>
+  </header>
+
+  <main class="container">
+    <div class="video-card">
+      <div class="video-wrap">
+        <video id="camera" playsinline autoplay></video>
+        <div id="overlay" class="overlay">Click “Start Camera”</div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Start Camera</button>
+        <button id="stopBtn" disabled>Stop Camera</button>
+      </div>
+
+      <p class="hint">
+        Works on <strong>localhost</strong> or over <strong>HTTPS</strong>. Allow camera permissions when prompted.
+      </p>
+      <p id="error" class="error" role="alert" aria-live="assertive"></p>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
