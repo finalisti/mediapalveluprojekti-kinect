@@ -4,6 +4,7 @@
   "description": "",
   "main": "src/index.ts",
   "scripts": {
+    "start-electron": "electron electron.js",
     "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",
@@ -22,10 +23,12 @@
   },
   "homepage": "https://github.com/finalisti/mediapalveluprojekti-kinect#readme",
   "devDependencies": {
+    "@electron/rebuild": "^4.0.1",
     "@eslint/js": "^9.36.0",
     "@types/express": "^5.0.3",
     "@types/node": "^24.5.2",
     "@types/ws": "^8.18.1",
+    "electron": "^38.2.2",
     "eslint": "^9.36.0",
     "nodemon": "^3.1.10",
     "ts-node": "^10.9.2",

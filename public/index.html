@@ -2,24 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>Kinect Color Feed</title>
+  <title>Kinect2 – Color</title>
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <main class="wrap">
-    <div class="panel">
+  <header class="topbar"><h1>Kinect2 – Color</h1></header>
+
+  <main class="container">
+    <div class="video-card">
       <div class="video-wrap">
-        <!-- Direct image preview (debug): if this moves, WS is good -->
-        <img id="debugImg" alt="Kinect frame" />
-        <!-- Canvas rendering -->
+        <!-- Direct image for debug -->
+        <img id="debugImg" alt="Kinect frame" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;" />
+        <!-- Canvas render -->
         <canvas id="colorCanvas"></canvas>
+        <!-- (optional) overlay canvas kept for future skeleton -->
+        <canvas id="skeletonCanvas" class="overlayCanvas"></canvas>
       </div>
-      <div class="status">
-        <span id="wsStatus">WS: connecting…</span>
-        <span id="fps">Frames: 0</span>
+
+      <div class="controls">
+        <span id="wsStatus" class="status">WS: connecting…</span>
+        <span id="fps" class="status">Frames: 0</span>
       </div>
+
+      <p class="hint">This is the **web** version (no Electron). It connects to the Node server via WebSocket.</p>
+      <p id="error" class="error" aria-live="assertive"></p>
     </div>
   </main>
+
+  <!-- IMPORTANT: load the browser client, not the Electron script -->
   <script src="./app.js"></script>
 </body>
 </html>
